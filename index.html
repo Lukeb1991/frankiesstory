@@ -54,33 +54,33 @@ const STORY = {
   music: "backtrack.mp3",
   finaleMusic: "reveal.mp3",
 
-  intro: "Happy birthday mate! I've turned some of our best bits into a few little puzzles. Solve them in order and there's a cake (and a surprise) waiting at the end.",
+  intro: "Happy birthday Brent! I've turned our best bits into a few little puzzles just for you dawg. Solve it you in order and there's a cake and a movie waiting at the end. Spoiler it's not 14 year old puss.",
 
   chapters: [
     {
       type: "wordle",
-      title: "Do it for the...",
-      hint: "The old-school video app we still quote every single week",
+      title: "Let's have a word...",
+      hint: "We quote them on the reg",
       answer: "VINES",
       memory: {
-        title: "Six seconds at a time",
-        note: "Years later and we still can't get through a night out without quoting one. Some things never get old.",
+        title: "Look at these finooks",
+        note: "Years later and we still can't get through a night without quoting this shit. This bitch empty...",
         photo: "pub-days.jpg",
         photoPosition: "center 30%"
       }
     },
     {
       type: "connections",
-      title: "Our greatest hits",
+      title: "Whattaya hear? Whattaya say?",
       groups: [
-        { name: "Classic Vines",          words: ["LEGITNESS", "YEET", "ROADWORKS", "LESBIAN"] },
-        { name: "New York memories",      words: ["HOBOKEN", "TOM AND JERRY'S", "BALLET SCHOOL", "LET IT RUN"] },
-        { name: "Our favourite pubs",     words: ["EAGLE", "UNION", "APE", "ANGLESEY"] },
+        { name: "Classic Vine Words",          words: ["LEGITNESS", "YEET", "ROADWORKS", "LESBIAN"] },
+        { name: "New York Mems",      words: ["HOBOKEN", "TOM AND JERRY'S", "BALLET SCHOOL", "LET IT RUN"] },
+        { name: "Parts of our favourite pubs",     words: ["EAGLE", "UNION", "APE", "ANGLESEY"] },
         { name: "Almost Friday lines",    words: ["RIP ASS", "MUCHACHO", "SOMEONE'S IN HERE", "WHY IS OUR SON CHINESE"] }
       ],
       memory: {
-        title: "New York, New York",
-        note: "Hoboken, Tom and Jerry's and letting it run. Best trip we've ever done. Same again soon?",
+        title: "It's New York we're talkin about here.",
+        note: "I mean what more can we say than Best trip ever! Truly unforgettable mate, now get me a Yuengling.",
         photo: "new-york.jpg",
         photoPosition: "center 35%"
       }
@@ -89,30 +89,30 @@ const STORY = {
       type: "crossword",
       title: "The Frankie files",
       words: [
-        { answer: "BARTON",   clue: "___ Place, our flat back in the day" },
-        { answer: "SNOOKER",  clue: "Where it all started" },
-        { answer: "PARKINN",  clue: "Where you used to work (4,3)" },
-        { answer: "ESTE",     clue: "Where you call home now" },
-        { answer: "BITTER",   clue: "Your pint of choice" },
-        { answer: "HORROR",   clue: "Our go-to film night" },
+        { answer: "BARTON",   clue: "___ Place, home to bras, phones museums and world cup charts" },
+        { answer: "SNOOKER",  clue: "Where our love story began" },
+        { answer: "PARKINN",  clue: "Where you used to work with Bargyyyy (4,3)" },
+        { answer: "ESTE",     clue: "This place stole you away" },
+        { answer: "BITTER",   clue: "Your pint of choice and similar to Kevs attitude about being left behind" },
+        { answer: "HORROR",   clue: "Our go to film genre, MUMMMMYYYYY DADDDDDDYYYY UNBORN ME!" },
         { answer: "NEWYORK",  clue: "Our favourite trip (3,4)" },
-        { answer: "SOPRANOS", clue: "The best TV show ever made (and yes, that's a fact)" }
+        { answer: "SOPRANOS", clue: "So no fucking Ziti now?" }
       ],
       memory: {
-        title: "Still at it",
-        note: "From Barton Place to the Sopranos on repeat. Cheers to all of it.",
+        title: "Ohhhhm, take it easy Frankie!",
+        note: "From Barton Place to New York. We've done alot Brent, cheers to all of it, sincerely.",
         photo: "stone-roses.jpg",
         photoPosition: "center 30%"
       }
     }
   ],
 
-  letter: `Happy birthday mate!
+  letter: `Happy birthday you !
 
-From the snooker table to Barton Place, New York and more Almost Friday than is probably healthy, you've been there for all of it.
+Divorced dads breaking down, conquering New York, showing me the bathroom and looking at the blues and the reds you've been such a huge part of my life.
 
-You're not getting a present this year. I've made you a film instead. Grab a bitter, turn the sound up and enjoy.`,
-  signOff: "Cheers,",
+You're a good friend bront 14/10 so i'm wishing you the happiest of birthdays, even if it's late, love you pal.`,
+  signOff: "Going hoooome,",
 
   // The finale: a premiere behind velvet curtains that plays the video file.
   film: {
@@ -121,7 +121,7 @@ You're not getting a present this year. I've made you a film instead. Grab a bit
     credit: "A Luke Bennett production",
     sub: "as himself"
   },
-  ending: "Here's to many more.",
+  ending: "Here's to many more cocksucker.",
 
   shareText: "Watched my birthday film. Absolute scenes. 🎬",
   makerLink: "https://dreamdaystudiostores.etsy.com"
@@ -1190,7 +1190,7 @@ const birthdayLine = (AGE ? 'Happy ' + ordinal(AGE) + ' birthday, ' : 'Happy bir
 document.title = 'Happy birthday, ' + STORY.to;
 $('#coverKicker').innerHTML = '';
 $('#coverKicker').append(document.createTextNode('Happy birthday!'));
-const kickSub = make('span', null, 'A little something for you');
+const kickSub = make('span', null, 'Is it my dick in a box?');
 $('#coverKicker').appendChild(kickSub);
 $('#introTo').textContent = 'Dear ' + STORY.to + ',';
 paragraphs($('#introBody'), STORY.intro);
@@ -2116,7 +2116,7 @@ function startCake(){
   const head = $('#cakeHead'), sub = $('#cakeSub'), next = $('#toLetter');
   head.classList.remove('pop');
   head.textContent = 'Make a wish';
-  sub.textContent = 'Then tap each candle to blow it out';
+  sub.textContent = 'tap to blow it, remember your first blowjob? how long did it take the guy to cum?';
   next.hidden = true;
   const slot = $('#cakeSlot');
   slot.textContent = '';
