@@ -54,7 +54,7 @@ const STORY = {
   music: "backtrack.mp3",
   finaleMusic: "reveal.mp3",
 
-  intro: "Happy birthday Brent! I've turned our best bits into a few little puzzles just for you dawg. Solve it you in order and there's a cake and a movie waiting at the end. Spoiler it's not 14 year old puss.",
+  intro: "Happy birthday Brent! I've turned some of our best bits into puzzles just for you dawg. Solve them and there's a cake and a movie waiting at the end. Spoiler it's not 14 year old puss.",
 
   chapters: [
     {
@@ -90,7 +90,7 @@ const STORY = {
       title: "The Frankie files",
       words: [
         { answer: "BARTON",   clue: "___ Place, home to bras, phones museums and world cup charts" },
-        { answer: "SNOOKER",  clue: "Where our love story began" },
+        { answer: "SNOOKER",  clue: "Where our bromance began, with chicken burgers and loose teeth" },
         { answer: "PARKINN",  clue: "Where you used to work with Bargyyyy (4,3)" },
         { answer: "ESTE",     clue: "This place stole you away" },
         { answer: "BITTER",   clue: "Your pint of choice and similar to Kevs attitude about being left behind" },
@@ -1194,7 +1194,7 @@ const kickSub = make('span', null, 'Is it my dick in a box?');
 $('#coverKicker').appendChild(kickSub);
 $('#introTo').textContent = 'Dear ' + STORY.to + ',';
 paragraphs($('#introBody'), STORY.intro);
-$('#introFrom').textContent = STORY.from + ' x';
+$('#introFrom').textContent = STORY.from;
 $('#storyTitle').textContent = STORY.bookTitle || 'Your story';
 $('#storyFor').textContent = 'for ' + STORY.to + ', from ' + STORY.from;
 ['#makerLink', '#makerLink2'].forEach(s => { $(s).href = STORY.makerLink || '#'; });
@@ -2077,7 +2077,7 @@ function showMemory(i, mode){
   const btn = $('#memoryBtn');
   if(mode === 'reread'){ btn.textContent = 'Close'; btn.onclick = hideMemory; }
   else if(allDone()){ btn.textContent = 'Time for cake'; btn.onclick = () => { location.hash = 'last-page'; }; }
-  else { btn.textContent = 'Continue our story'; btn.onclick = () => { location.hash = 'story'; }; }
+  else { btn.textContent = 'Continue your story'; btn.onclick = () => { location.hash = 'story'; }; }
 
   const o = $('#memory');
   o.classList.remove('show'); void o.offsetWidth;
